@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121716"><title>Hello Brawl · Студия кадра</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="render.js"></script><script defer src="controls.js"></script><script defer src="app.js"></script>
+</head><body>
+<header class="mast">
+ <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><strong>hello-brawl</strong><small>СТУДИЯ КАДРА</small></div></div>
+ <button id="openFile" class="import"><b aria-hidden="true">＋</b> Открыть видео</button>
+ <input id="pickFile" type="file" accept="video/*" hidden>
+</header>
+<main class="workspace">
+ <section class="monitor" aria-label="Просмотр">
+  <div class="sectionhead"><span><i class="dot"></i> МОНИТОР</span><span id="sourceTag">ДЕМОРЕЖИМ</span></div>
+  <div id="stage"><canvas id="screen" width="960" height="540" aria-label="Кадр с выбранными эффектами"></canvas><div id="controlLayer"></div>
+   <button id="exitClean" hidden>↙ Вернуть интерфейс</button>
+  </div>
+  <video id="sourcePlayer" playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="transport">
+   <button id="play" aria-label="Воспроизвести или приостановить">Пауза</button><button id="restart" title="В начало" aria-label="В начало">↶</button>
+   <input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Позиция видео" disabled>
+   <output id="time">Демо</output>
+   <button id="clean" title="Скрыть интерфейс" aria-label="Чистый кадр">⛶</button>
+  </div>
+  <div class="fileline"><span id="filename">Демонстрационная сцена</span><button id="demo" hidden>Вернуть демо</button></div>
+  <p id="status" role="status" aria-live="polite">Откройте локальное видео или настройте эффекты на демосцене.</p>
+ </section>
+ <section class="inspector" aria-label="Настройки просмотра">
+  <div class="sectionhead"><span>НАСТРОЙКИ</span><span>01 / STUDIO</span></div>
+  <nav class="tabs" aria-label="Группы настроек"><button data-pane="frame" aria-pressed="true">Кадр</button><button data-pane="color" aria-pressed="false">Цвет</button><button data-pane="controls" aria-pressed="false">Кнопки</button></nav>
+  <div id="frame" class="pane"><h1>Кадр и движение</h1><p>Измените пропорции или добавьте шлейф к движущимся объектам.</p>
+    <div id="frameSliders"></div>
+    <label class="check"><input id="reduceMotion" type="checkbox"> Без шлейфа движения</label>
+    <label class="check"><input id="lightweight" type="checkbox"> Лёгкий режим</label><p class="micro">До 720 пикселей по длинной стороне и примерно 20 кадров/с. Исходный файл не меняется.</p>
+    <button class="plain" id="resetFrame">Сбросить кадр</button>
+  </div>
+  <div id="color" class="pane" hidden><h1>Цветокоррекция</h1><p>Начните с экспозиции, затем подберите контраст и оттенок.</p><div id="colorSliders"></div><button class="plain" id="resetColor">Сбросить цвет</button></div>
+  <div id="controls" class="pane" hidden><h1>Раскладка кнопок</h1><p>Включите редактор и перетащите кнопку прямо на изображении. Компактные кнопки можно заменить обычной панелью под кадром.</p>
+   <button id="editControls" class="action" aria-pressed="false">Редактировать раскладку</button>
+   <div id="layoutSliders"></div><button class="plain" id="resetControls">Сбросить раскладку</button>
+  </div>
+  <div class="privacy"><span aria-hidden="true">◉</span> Только на устройстве. Исходное видео не изменяется.</div>
+ </section>
+</main>
+</body></html>

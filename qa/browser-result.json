@@ -1,0 +1,126 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "name": "boot",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "local-clip-only",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "filename",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "decoded-frame",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "horizontal-stretch-changes-image",
+      "pass": true,
+      "detail": {
+        "x_before": 471.98,
+        "x_after": 550.0
+      }
+    },
+    {
+      "name": "frame-reset",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "trail-control",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "reduced-motion",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "saturation-changes-pixels",
+      "pass": true,
+      "detail": 11.851
+    },
+    {
+      "name": "color-reset",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exposure-changes-pixels",
+      "pass": true,
+      "detail": 144.26
+    },
+    {
+      "name": "contrast-changes-pixels",
+      "pass": true,
+      "detail": 46.715
+    },
+    {
+      "name": "warmth-changes-pixels",
+      "pass": true,
+      "detail": 9.83
+    },
+    {
+      "name": "manual-overlay",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "tiny-controls",
+      "pass": true,
+      "detail": {
+        "normal": 44,
+        "small": 8
+      }
+    },
+    {
+      "name": "manual-drag",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "layout-reset",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "clean-mode",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "clean-mode-return",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "return-demo",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "portrait-no-horizontal-overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "offline-no-network",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no-runtime-exceptions",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}
